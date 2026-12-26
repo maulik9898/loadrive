@@ -165,7 +165,9 @@ fieldset { border: 0; padding: 0; grid-column: 1 / -1; min-width: 0 } legend { f
 .pick input { position: absolute; opacity: 0 } .pick label:hover { border-color: var(--ink) }
 .pick label:has(:checked) { background: var(--ink); border-color: var(--ink); color: #fff } .pick label:has(:focus-visible) { outline: 3px solid var(--orange); outline-offset: 2px }
 .send { grid-column: 1 / -1; display: flex; align-items: center; gap: 22px; flex-wrap: wrap } .send .btn { min-height: 58px; padding: 0 30px; font-size: 18px } .send p { color: var(--ink-2) }
-.sent { margin-top: 32px; padding: 24px 26px; background: #fff; border-radius: 12px; font-size: 18px }
+.sent { margin-top: 32px; padding: 24px 26px; background: #fff; border-radius: 12px; font-size: 18px } .send .btn:disabled { background: var(--ink-2); cursor: default }
+.sent:focus { outline: 0 } .sent a { white-space: nowrap }
+.ask form[hidden], .ask.thanks > p:not(.sent) { display: none }
 
 /* contact */
 .call { position: relative; height: 100vh; height: 100lvh; min-height: 640px; touch-action: pan-y }

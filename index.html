@@ -110,7 +110,7 @@
   <div class="side"><div class="ask">
     <h2>What’s going where?</h2>
     <p>Accurate sizes and weights get you an accurate price. If you’re unsure, tell us what you know and we’ll call.</p>
-    <form id="ask" novalidate>
+    <form id="ask" data-send="" novalidate>
       <label class="f"><span>Pickup suburb and postcode</span><input id="q-from" name="from" data-end="0" spellcheck="false" required autocomplete="off" placeholder="Cairns QLD 4870"></label>
       <label class="f"><span>Delivery suburb and postcode</span><input id="q-to" name="to" data-end="1" spellcheck="false" required autocomplete="off" placeholder="Hindmarsh Valley SA 5211"></label>
       <fieldset><legend>Freight type</legend><div class="pick">
@@ -121,6 +121,7 @@
       <label class="f"><span>Your name</span><input name="name" autocomplete="name" required></label>
       <label class="f"><span>Phone</span><input name="phone" type="tel" autocomplete="tel" required></label>
       <label class="f w"><span>Email</span><input name="email" type="email" autocomplete="email" required></label>
+      <div class="vh" aria-hidden="true"><label>Leave this empty<input name="leave_empty" tabindex="-1" autocomplete="off"></label></div>
       <div class="send"><button class="btn">Get a quote</button><p>Or call <a href="tel:+61480002139">+61 480 002 139</a></p></div>
     </form>
     <p class="sent" id="sent" tabindex="-1" hidden></p>
