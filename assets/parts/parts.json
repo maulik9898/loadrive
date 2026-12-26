@@ -1,0 +1,234 @@
+{
+ "_format": "vertex: float32 x,y,z; int8 nx,ny,nz,0; uint8 r,g,b,openness (20 bytes). Then uint32 indices, counter-clockwise from outside. Little-endian.",
+ "semi_hi": {
+  "file": "semi_hi.bin",
+  "vertices": 9508,
+  "indices": 26919,
+  "triangles": 8973,
+  "bytes": 297836,
+  "min": [
+   -0.5,
+   -0.09406,
+   0.0
+  ],
+  "max": [
+   0.5,
+   0.09406,
+   0.25687
+  ]
+ },
+ "semi_lo": {
+  "file": "semi_lo.bin",
+  "vertices": 1282,
+  "indices": 2466,
+  "triangles": 822,
+  "bytes": 35504,
+  "min": [
+   -0.5,
+   -0.09055,
+   0.0
+  ],
+  "max": [
+   0.5,
+   0.09055,
+   0.25767
+  ]
+ },
+ "rigid_lo": {
+  "file": "rigid_lo.bin",
+  "vertices": 748,
+  "indices": 1485,
+  "triangles": 495,
+  "bytes": 20900,
+  "min": [
+   -0.5,
+   -0.16761,
+   0.0
+  ],
+  "max": [
+   0.5,
+   0.16761,
+   0.44531
+  ]
+ },
+ "flat_lo": {
+  "file": "flat_lo.bin",
+  "vertices": 1545,
+  "indices": 2823,
+  "triangles": 941,
+  "bytes": 42192,
+  "min": [
+   -0.5,
+   -0.09066,
+   0.0
+  ],
+  "max": [
+   0.5,
+   0.09066,
+   0.25312
+  ]
+ },
+ "opera_house": {
+  "file": "opera_house.bin",
+  "vertices": 1355,
+  "indices": 4917,
+  "triangles": 1639,
+  "bytes": 46768,
+  "min": [
+   -0.3,
+   -0.16,
+   0.0
+  ],
+  "max": [
+   0.27,
+   0.16,
+   0.22983
+  ]
+ },
+ "harbour_bridge": {
+  "file": "harbour_bridge.bin",
+  "vertices": 3052,
+  "indices": 7578,
+  "triangles": 2526,
+  "bytes": 91352,
+  "min": [
+   -0.56,
+   -0.103,
+   -0.04
+  ],
+  "max": [
+   0.56,
+   0.103,
+   0.30438
+  ]
+ },
+ "uluru": {
+  "file": "uluru.bin",
+  "vertices": 1464,
+  "indices": 7800,
+  "triangles": 2600,
+  "bytes": 60480,
+  "min": [
+   -0.53816,
+   -0.29214,
+   -0.015
+  ],
+  "max": [
+   0.58675,
+   0.28502,
+   0.185
+  ]
+ },
+ "turbine_mast": {
+  "file": "turbine_mast.bin",
+  "vertices": 79,
+  "indices": 318,
+  "triangles": 106,
+  "bytes": 2852,
+  "min": [
+   -0.026,
+   -0.00685,
+   -0.01
+  ],
+  "max": [
+   0.0165,
+   0.00685,
+   0.308
+  ],
+  "hub": [
+   0.02,
+   0,
+   0.301
+  ]
+ },
+ "turbine_rotor": {
+  "file": "turbine_rotor.bin",
+  "vertices": 196,
+  "indices": 546,
+  "triangles": 182,
+  "bytes": 6104,
+  "min": [
+   -0.0035,
+   -0.13213,
+   -0.07686
+  ],
+  "max": [
+   0.0105,
+   0.13194,
+   0.152
+  ],
+  "axis": [
+   1,
+   0,
+   0
+  ]
+ },
+ "silo": {
+  "file": "silo.bin",
+  "vertices": 1022,
+  "indices": 3114,
+  "triangles": 1038,
+  "bytes": 32896,
+  "min": [
+   -0.16,
+   -0.053,
+   0.0
+  ],
+  "max": [
+   0.224,
+   0.053,
+   0.221
+  ]
+ },
+ "lighthouse": {
+  "file": "lighthouse.bin",
+  "vertices": 788,
+  "indices": 2364,
+  "triangles": 788,
+  "bytes": 25216,
+  "min": [
+   -0.075,
+   -0.031,
+   0.0
+  ],
+  "max": [
+   0.031,
+   0.031,
+   0.2
+  ]
+ },
+ "sailboat": {
+  "file": "sailboat.bin",
+  "vertices": 255,
+  "indices": 795,
+  "triangles": 265,
+  "bytes": 8280,
+  "min": [
+   -0.042,
+   -0.0132,
+   -0.006
+  ],
+  "max": [
+   0.052,
+   0.0132,
+   0.128
+  ]
+ },
+ "sea_stack": {
+  "file": "sea_stack.bin",
+  "vertices": 476,
+  "indices": 1380,
+  "triangles": 460,
+  "bytes": 15040,
+  "min": [
+   -0.05861,
+   -0.05033,
+   -0.03
+  ],
+  "max": [
+   0.06354,
+   0.04512,
+   0.16534
+  ]
+ }
+}
